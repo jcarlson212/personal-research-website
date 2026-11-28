@@ -31,28 +31,6 @@ export const news: { date: string; text: string; href?: string }[] = [
   { date: 'May 2026', text: 'Left Amazon to work full-time as an independent researcher.' },
 ]
 
-/* ---- Research themes ------------------------------------------------------ */
-export const themes: { name: string; text: string; papers: { label: string; href: string }[] }[] = [
-  {
-    name: 'Exploration in RL',
-    text: 'Exploration methods that use the topological structure of where an agent has already been, from archive-based exploration over topological benchmarks to online RL for locomotion and manipulation.',
-    papers: [
-      { label: 'MSPT', href: '#mspt' },
-      { label: 'TopoExplore', href: '#topoexplore' },
-      { label: 'TopoGym', href: '#topogym' },
-    ],
-  },
-  {
-    name: 'Human-guided search',
-    text: 'Using a model of how a specific person plays chess to decide which moves are worth searching, so that what a model explores is shaped by that person. In the longer run: robots that can tell when a gap in their experience is worth a person\'s attention.',
-    papers: [
-      { label: 'Beyond Imitation', href: '#beyond-imitation' },
-      { label: 'Matilda', href: '#matilda' },
-      { label: 'garrychess.ai', href: 'https://www.garrychess.ai' },
-    ],
-  },
-]
-
 /* ---- Publications ---------------------------------------------------------
    Newest first. `authors` is printed with the site owner's name in bold.
    `media` renders inline under the entry.
@@ -64,7 +42,7 @@ export type Media =
   | { kind: 'video'; src: string; caption?: string }
 
 export interface Paper {
-  /** Anchor id, used by the research themes. */
+  /** Anchor id. */
   id: string
   title: string
   /** One-line takeaway shown under the links. */

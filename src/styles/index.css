@@ -182,14 +182,6 @@ strong {
   font-weight: 700;
 }
 
-/* ---- Research themes --------------------------------------------------------- */
-.themes {
-  padding-left: 1.2rem;
-}
-.themes li {
-  margin-bottom: 0.7rem;
-}
-
 /* ---- Publications ----------------------------------------------------------- */
 .pub {
   margin-bottom: 2rem;

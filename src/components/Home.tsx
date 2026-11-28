@@ -4,7 +4,6 @@ import MediaBlock from './Media'
 import {
   profile,
   news,
-  themes,
   publications,
   talks,
   education,
@@ -16,7 +15,7 @@ import {
 } from '../data/content'
 import { postsByDate } from '../data/blog'
 
-const SECTIONS = ['news', 'research', 'publications', 'blog', 'talks', 'cv']
+const SECTIONS = ['news', 'publications', 'blog', 'talks', 'cv']
 
 /** Renders `**bold**` spans in a plain string. */
 function rich(text: string): ReactNode[] {
@@ -131,19 +130,6 @@ export default function Home() {
               </Fragment>
             ))}
           </dl>
-        </section>
-
-        <section id="research">
-          <h2>Research</h2>
-          <ul className="themes">
-            {themes.map((t) => (
-              <li key={t.name}>
-                <strong>{t.name}.</strong> {t.text}
-                <br />
-                <em>Key work:</em> <Joined links={t.papers} sep=", " />
-              </li>
-            ))}
-          </ul>
         </section>
 
         <section id="publications">
