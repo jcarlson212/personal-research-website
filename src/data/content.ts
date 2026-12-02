@@ -23,11 +23,12 @@ export const profile = {
 
 /* ---- News (newest first) -------------------------------------------------- */
 export const news: { date: string; text: string; href?: string }[] = [
+  { date: 'Dec 2026', text: 'Matilda accepted at AAAI 2027.', href: '#matilda' },
   { date: 'Nov 2026', text: 'Submitted an extended abstract to RSS 2027.' },
   { date: 'Oct 2026', text: 'Joined Benjamin Riviere at NYU as a visiting researcher.' },
   { date: 'Aug 2026', text: 'New blog post: A Tour of TopoGym.', href: '/blog/a_tour_of_topogym' },
   { date: 'Jul 2026', text: 'TopoExplore preprint on arXiv.', href: 'https://arxiv.org/abs/2607.09971' },
-  { date: 'Jun 2026', text: 'Matilda preprint on arXiv; under review at AAAI 2027.', href: 'https://arxiv.org/abs/2606.25176' },
+  { date: 'Jun 2026', text: 'Matilda preprint on arXiv.', href: 'https://arxiv.org/abs/2606.25176' },
   { date: 'May 2026', text: 'Left Amazon to work full-time as an independent researcher.' },
 ]
 
@@ -131,7 +132,7 @@ export const publications: Paper[] = [
     title: 'Matilda: Engine-Agnostic Search with Human Policy Guidance',
     tldr: 'Decouples search from neural human-policy priors, then recombines them with a residual re-ranker for state-of-the-art elite move prediction.',
     authors: 'Jason Carlson',
-    venue: ['Preprint', 'Under review at AAAI 2027 (Phase 2)'],
+    venue: ['AAAI 2027'],
     links: [
       { label: 'paper', href: 'https://arxiv.org/abs/2606.25176' },
       { label: 'project page', href: 'https://www.garrychess.ai' },
@@ -283,5 +284,5 @@ export const coursework = {
 
 export const meta = {
   /** Bump when content changes meaningfully. */
-  updated: 'November 2026',
+  updated: 'December 2026',
 }
