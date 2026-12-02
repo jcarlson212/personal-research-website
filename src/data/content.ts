@@ -75,18 +75,6 @@ export const publications: Paper[] = [
     },
   },
   {
-    id: 'engine-consultation',
-    title: 'Learned, Adaptive Engine Consultation for Human Move Prediction',
-    tldr: 'An RL controller that decides which candidate moves are worth searching with Stockfish, and how deeply, under a compute budget.',
-    venue: ['In preparation'],
-    links: [{ label: 'project page', href: 'https://www.garrychess.ai' }],
-    media: {
-      kind: 'video',
-      src: '/reinforcement_learning_human_chess_example.mp4',
-      caption: 'Teaser: a rough preview of what this paper is aiming for.',
-    },
-  },
-  {
     id: 'topoexplore',
     title: 'TopoExplore: Homology as an Exploration Signal',
     tldr: 'Uses the holes in the visited space as a signal for where to explore, building on Go-Explore.',
