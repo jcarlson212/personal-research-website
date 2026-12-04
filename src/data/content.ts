@@ -58,9 +58,10 @@ export interface Paper {
 export const publications: Paper[] = [
   {
     id: 'mspt',
-    title: 'Minimum Spanning Persistence Trees for Robotics',
+    title: 'Multi-Scale Topological State Entropy for Reinforcement Learning in Robotics',
     tldr: 'An RL exploration paper looking at new ways to use state entropy.',
-    venue: ['In preparation for RSS 2027', 'Draft ready for the extended-abstract submission'],
+    authors: 'Jason Carlson, Benjamin Riviere',
+    venue: ['Extended abstract submitted to RSS 2027'],
     links: [],
     media: {
       kind: 'tabs',
