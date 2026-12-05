@@ -58,7 +58,7 @@ export interface Paper {
 export const publications: Paper[] = [
   {
     id: 'mspt',
-    title: 'Multi-Scale Topological State Entropy for Reinforcement Learning in Robotics',
+    title: 'Topological Filtrations for State Entropy Estimation in Robotic Reinforcement Learning',
     tldr: 'An RL exploration paper looking at new ways to use state entropy.',
     authors: 'Jason Carlson, Benjamin Riviere',
     venue: ['Extended abstract submitted to RSS 2027'],
