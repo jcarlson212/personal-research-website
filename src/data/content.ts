@@ -95,7 +95,7 @@ export const publications: Paper[] = [
     title: 'TopoGym: Environments and Benchmarks for Topological Exploration in RL',
     tldr: 'Gridworld and continuous environments whose topology is known exactly, for testing sparse-reward exploration.',
     authors: 'Jason Carlson',
-    venue: ['Open-source library'],
+    venue: ['Open-source library', 'Targeting NeurIPS 2027 Evaluations & Datasets Track'],
     links: [
       { label: 'code', href: 'https://github.com/jcarlson212/TopoGym' },
       { label: 'blog post', href: '/blog/a_tour_of_topogym' },
