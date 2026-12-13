@@ -142,7 +142,7 @@ export const publications: Paper[] = [
     id: 'automl',
     title: 'The Use of AutoML for Predicting Intracranial Aneurysm Rupture',
     tldr: 'Benchmarks automated ML against hand-engineered pipelines for aneurysm-rupture risk prediction.',
-    authors: 'Jason Carlson, B. H. Carlson',
+    authors: 'B. H. Carlson, Jason Carlson',
     venue: ['CNS 2025 (Poster)'],
     links: [
       { label: 'paper', href: 'https://docs.google.com/document/d/1HFvOFimXU8G6AL21yJkcq3okjf4Dxz0A0LRsxWaVJ_4/edit?usp=sharing' },
