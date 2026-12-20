@@ -93,7 +93,8 @@ export const publications: Paper[] = [
   {
     id: 'topogym',
     title: 'TopoGym: Environments and Benchmarks for Topological Exploration in RL',
-    tldr: 'Gridworld and continuous environments whose topology is known exactly, for testing sparse-reward exploration.',
+    tldr:
+      'Gridworld and continuous environments whose topology is known exactly, for testing sparse-reward exploration. We are now creating 3D scans of real environments that track task-relevant topologies for embodied systems.',
     authors: 'Jason Carlson, Benjamin Riviere',
     venue: ['Open-source library', 'Targeting NeurIPS 2027 Evaluations & Datasets Track'],
     links: [
