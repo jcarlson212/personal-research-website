@@ -125,7 +125,7 @@ export const publications: Paper[] = [
     links: [
       { label: 'paper', href: 'https://arxiv.org/abs/2606.25176' },
       { label: 'code', href: 'https://github.com/GarryChess/matilda-aaai' },
-      { label: 'UCI engine', href: 'https://github.com/GarryChess/matilda-uci' },
+      { label: 'uci engine', href: 'https://github.com/GarryChess/matilda-uci' },
       { label: 'demo', href: 'https://www.garrychess.ai/matilda' },
       { label: 'project page', href: 'https://www.garrychess.ai' },
     ],
